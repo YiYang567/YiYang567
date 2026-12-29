@@ -1,4 +1,4 @@
-# Hi, I'm Yi Yang 👋
+# Hi, I'm Yi 👋
 
 ### ICT Graduate | Junior Software Developer | Front-End & Full-Stack Development
 
