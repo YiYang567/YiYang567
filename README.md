@@ -2,7 +2,7 @@
 
 ### ICT Graduate | Junior Software Developer | Front-End & Full-Stack Development
 
-Welcome to my GitHub profile! I'm an ICT student at **Turku University of Applied Sciences (Turku AMK), Finland**, with a strong interest in web development and software engineering.
+Welcome to my GitHub profile! I'm graduate at **Turku University of Applied Sciences (Turku AMK), Finland**, with a strong interest in web development and software engineering.
 
 I enjoy building practical applications, solving technical problems, and continuously improving my development skills.
 
