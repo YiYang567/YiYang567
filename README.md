@@ -1,6 +1,6 @@
 # Hi, I'm Yi Yang 👋
 
-### ICT Student | Junior Software Developer | Front-End & Full-Stack Development
+### ICT Graduate | Junior Software Developer | Front-End & Full-Stack Development
 
 Welcome to my GitHub profile! I'm an ICT student at **Turku University of Applied Sciences (Turku AMK), Finland**, with a strong interest in web development and software engineering.
 
