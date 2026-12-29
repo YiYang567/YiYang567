@@ -93,6 +93,8 @@ A web-based vocabulary learning application developed as part of my ICT thesis p
 ## 📫 Connect With Me
 
 - GitHub: [YiYang567](https://github.com/YiYang567)
+- Linkedln: [YiYang](https://www.linkedin.com/in/yi-yang-568160347/)
+
 
 ---
 
